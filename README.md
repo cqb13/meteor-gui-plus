@@ -1,5 +1,8 @@
 # Meteor GUI Plus
 
+> [!IMPORTANT]
+> Meteor GUI Plus is being merged into [Numby Hack](https://github.com/cqb13/Numby-hack) and this repo is being archived. All future maintenance and updates will be made in Numby Hack.
+
 Meteor theme for a grid GUI
 
 [Find more cool addons here](https://meteoraddons.com/)
